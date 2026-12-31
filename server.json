@@ -3,7 +3,26 @@
   "name": "com.wappmcp/whatsapp",
   "title": "WappMCP",
   "description": "Your own WhatsApp for your AI agent: read, search, answer and send. Hosted, with a full API.",
-  "version": "1.0.0",
+  "version": "1.0.1",
+  "repository": {
+    "url": "https://github.com/Automate-Anything/whatsapp-mcp",
+    "source": "github",
+    "id": "1519123188"
+  },
   "websiteUrl": "https://wappmcp.com",
-  "remotes": [{ "type": "streamable-http", "url": "https://wappmcp.com/mcp" }]
+  "icons": [
+    {
+      "src": "https://wappmcp.com/site/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://wappmcp.com/mcp"
+    }
+  ]
 }
