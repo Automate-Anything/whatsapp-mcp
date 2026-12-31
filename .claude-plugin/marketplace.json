@@ -1,0 +1,15 @@
+{
+  "name": "wappmcp",
+  "owner": {
+    "name": "Automate Anything",
+    "email": "support@wappmcp.com"
+  },
+  "description": "WhatsApp for Claude Code",
+  "plugins": [
+    {
+      "name": "whatsapp",
+      "source": "./",
+      "description": "Your own WhatsApp for your AI agent: read, search, answer and send. Hosted, with a full API."
+    }
+  ]
+}

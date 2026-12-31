@@ -1,0 +1,20 @@
+{
+  "name": "whatsapp",
+  "version": "1.0.0",
+  "description": "Your own WhatsApp for your AI agent: read, search, answer and send. Hosted, with a full API.",
+  "author": {
+    "name": "Automate Anything",
+    "url": "https://wappmcp.com/about"
+  },
+  "homepage": "https://wappmcp.com",
+  "repository": "https://github.com/Automate-Anything/whatsapp-mcp",
+  "license": "MIT",
+  "keywords": [
+    "whatsapp",
+    "whatsapp-mcp",
+    "messaging",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://wappmcp.com/privacy"
+}

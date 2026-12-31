@@ -1,0 +1,12 @@
+{
+  "name": "whatsapp-mcp",
+  "version": "1.0.0",
+  "description": "Your own WhatsApp for your AI agent: read, search, answer and send. Hosted, with a full API.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "whatsapp": {
+      "type": "http",
+      "url": "https://wappmcp.com/mcp"
+    }
+  }
+}
